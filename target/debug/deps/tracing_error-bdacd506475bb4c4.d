@@ -1,0 +1,10 @@
+C:\Users\Windows 10 PRO\Documents\my_own_tui\target\debug\deps\tracing_error-bdacd506475bb4c4.d: C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\lib.rs C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\backtrace.rs C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\error.rs C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\layer.rs
+
+C:\Users\Windows 10 PRO\Documents\my_own_tui\target\debug\deps\libtracing_error-bdacd506475bb4c4.rlib: C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\lib.rs C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\backtrace.rs C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\error.rs C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\layer.rs
+
+C:\Users\Windows 10 PRO\Documents\my_own_tui\target\debug\deps\libtracing_error-bdacd506475bb4c4.rmeta: C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\lib.rs C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\backtrace.rs C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\error.rs C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\layer.rs
+
+C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\lib.rs:
+C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\backtrace.rs:
+C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\error.rs:
+C:\Users\Windows\ 10\ PRO\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-error-0.2.1\src\layer.rs:
